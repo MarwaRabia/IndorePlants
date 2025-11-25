@@ -184,4 +184,6 @@ const sr = ScrollReveal({
 ```
 
 
-**Made with 💚 by LightCode**
+## Deploying my project
+
+- [Live Site URL](https://thunderous-selkie-c0435a.netlify.app/)
